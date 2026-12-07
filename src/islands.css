@@ -1,0 +1,33 @@
+/* Layout glue for the React Bits islands. Brand tokens live in styles.css. */
+.rb-host{display:contents}
+.rb-blur{margin:0}
+.rb-count{font-variant-numeric:tabular-nums}
+
+/* Animated backgrounds sit behind the content of a band. */
+.phero{position:relative;overflow:hidden}
+.hero>.wrap,.phero>.wrap{position:relative;z-index:2}
+.rb-bg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero .rb-bg{right:30%;-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent);mask-image:linear-gradient(90deg,#000 55%,transparent)}
+.phero .rb-bg[data-rb-bg="threads"]{left:30%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.phero .rb-bg[data-rb-bg="dots"]{-webkit-mask-image:radial-gradient(120% 90% at 70% 30%,#000 30%,transparent 80%);mask-image:radial-gradient(120% 90% at 70% 30%,#000 30%,transparent 80%)}
+
+/* Spotlight cards: the card's own surface moves to the spotlight wrapper. */
+.spotlight-card.rb-spot{padding:0;display:flex;flex-direction:column;border-radius:22px}
+.spotlight-card.rb-spot--service{border-radius:0}
+.rb-adopt{flex:1;display:flex;flex-direction:column}
+.rb-adopt>.pcard,.rb-adopt>.svc{flex:1;background:transparent!important;box-shadow:none!important}
+.rb-spot--product{transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+@media(hover:hover) and (pointer:fine){
+  .rb-spot--product:hover{transform:translateY(-4px);box-shadow:0 28px 50px -28px rgba(2,20,14,.45)}
+  .rb-adopt>.pcard:hover{transform:none}
+}
+
+/* Template strip on the home page. */
+.strip{padding:22px var(--gutr) 22px var(--gut);border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+.strip-label{font-weight:600;font-size:14px;color:var(--soft);white-space:nowrap}
+.strip ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.rb-chip,.strip li{display:inline-flex;align-items:center;height:34px;padding:0 14px;border:1px solid var(--line);border-radius:999px;font:500 14px/1 Inter,system-ui,sans-serif;color:var(--ink);white-space:nowrap;background:var(--paper)}
+.rb-loop{min-width:0}
+@media(max-width:900px){.strip .wrap{grid-template-columns:minmax(0,1fr);gap:12px}}
+.rb-adopt-inline{display:flex}
