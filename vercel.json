@@ -1,0 +1,79 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/advisory",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/templates",
+      "destination": "https://store.ardentelgroup.com/templates",
+      "permanent": true
+    },
+    {
+      "source": "/templates/:path*",
+      "destination": "https://store.ardentelgroup.com/templates/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/bundles",
+      "destination": "https://store.ardentelgroup.com/bundles",
+      "permanent": true
+    },
+    {
+      "source": "/bundles/:path*",
+      "destination": "https://store.ardentelgroup.com/bundles/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/assessment",
+      "destination": "https://store.ardentelgroup.com/assessment",
+      "permanent": true
+    },
+    {
+      "source": "/assessment/:path*",
+      "destination": "https://store.ardentelgroup.com/assessment/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/checkout/:path*",
+      "destination": "https://store.ardentelgroup.com/checkout/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/thanks",
+      "destination": "https://store.ardentelgroup.com/thanks",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "https://store.ardentelgroup.com/terms",
+      "permanent": true
+    },
+    {
+      "source": "/license",
+      "destination": "https://store.ardentelgroup.com/license",
+      "permanent": true
+    },
+    {
+      "source": "/refunds",
+      "destination": "https://store.ardentelgroup.com/refunds",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "https://store.ardentelgroup.com/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://store.ardentelgroup.com/api/:path*",
+      "permanent": true
+    }
+  ]
+}
